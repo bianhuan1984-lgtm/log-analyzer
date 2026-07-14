@@ -1,0 +1,22 @@
+# .NET 构建产物
+bin/
+obj/
+
+# Visual Studio / Rider / VS Code 用户级缓存
+*.user
+*.suo
+.vs/
+.idea/
+[Bb]in/
+[Oo]bj/
+
+# 发布产物（包含 ~64MB 单文件 exe，不应入库）
+publish/
+*.publish.xml
+
+# 调试符号
+*.pdb
+
+# 操作系统杂物
+Thumbs.db
+.DS_Store

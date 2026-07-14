@@ -1,0 +1,16 @@
+# 构建产物
+bin/
+obj/
+publish/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# 临时
+*.tmp
+*.bak
+.wtest/

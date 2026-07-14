@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SecsLogAnalyzer.Core/SecsLogAnalyzer.Core.csproj" />
+  <Project Path="SecsLogAnalyzer.Wpf/SecsLogAnalyzer.Wpf.csproj" />
+  <Project Path="SecsLogAnalyzer/SecsLogAnalyzer.csproj" />
+</Solution>
